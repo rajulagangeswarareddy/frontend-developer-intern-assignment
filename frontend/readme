@@ -1,0 +1,52 @@
+# 🚀 Frontend Developer Intern Assignment – Task Manager App (MERN Stack)
+
+## 🧩 Project Overview
+
+This is a **Full Stack Task Manager Web Application** built using the **MERN stack** — **MongoDB**, **Express.js**, **React.js (Vite)**, and **Node.js**.  
+The application allows users to **register, log in, manage tasks (CRUD)**, and access a secure **dashboard**.
+
+This project demonstrates frontend engineering, backend API integration, and authentication using **JWT**.
+
+---
+
+## 🧠 Features
+
+### 👤 Authentication
+- Register new users  
+- Login with JWT token  
+- Logout and protected routes  
+
+### ✅ Dashboard
+- Create, Read, Update, Delete (CRUD) tasks  
+- Responsive design  
+- Filter & search tasks  
+
+### ⚙️ Backend
+- Node.js + Express.js REST APIs  
+- MongoDB database with Mongoose  
+- JWT-based authentication  
+- Password hashing with bcrypt  
+
+### 💅 Frontend
+- React (Vite) + Tailwind CSS  
+- Context API for global state  
+- Axios for API requests  
+- Protected routes using React Router  
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+|-----------|-------------|
+| **Frontend** | React.js (Vite), Tailwind CSS |
+| **Backend** | Node.js, Express.js |
+| **Database** | MongoDB |
+| **Authentication** | JWT (JSON Web Token) |
+| **HTTP Client** | Axios |
+| **State Management** | React Context API |
+
+---
+
+## 📁 Folder Structure
+
